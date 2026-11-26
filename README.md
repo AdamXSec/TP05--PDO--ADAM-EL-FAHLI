@@ -23,6 +23,7 @@ gestion_etudiants/
 └── README.md
 ```
 
+
 ## Installation
 
 1. Démarrer **Apache** et **MySQL** dans XAMPP.
